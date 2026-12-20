@@ -2,7 +2,7 @@
 
 Counts and classifies scattered Egyptian coins (25 PT, 50 PT, and 1 EGP) from a single overhead photo using Gaussian blur, Hough Circle Transform, ISO/IEC 7810 ID-1 card calibration (85.60 × 53.98 mm), and an optional HSV saturation check to separate bimetallic 1 EGP coins from legacy 2005 brass 50 PT coins. Built as a single-file, explainable classical computer vision pipeline for CSE381 at MSA University.
 
-![demo](assets/demo.jpg)
+![demo](demo_jpg.png)
 
 ## Results
 
@@ -27,15 +27,15 @@ Counts and classifies scattered Egyptian coins (25 PT, 50 PT, and 1 EGP) from a 
 git clone [https://github.com/](https://github.com/)<MohamedAshraf760>/egyptian-coin-counter.git
 cd egyptian-coin-counter
 pip install -r requirements.txt
-python coin_counter.py --image assets/sample_coins.jpg --mode card
+python coin_counter.py --image sample_coins.jpg.jpeg --mode card
 ```
 Enable the bimetallic 25 mm color check (prints `sat_delta` per coin):
 ```bash
-python coin_counter.py --image assets/sample_coins.jpg --mode card --color-check
+python coin_counter.py --image sample_coins.jpg.jpeg --mode card --color-check
 ```
 Reference-coin fallback (no card — place a 1 EGP coin on the far left):
 ```bash
-python coin_counter.py --image assets/sample_coins.jpg --mode coin --ref-coin-mm 25
+python coin_counter.py --image sample_coins.jpg.jpeg --mode coin --ref-coin-mm 25
 ```
 
 ## Reference Specifications
